@@ -20,5 +20,37 @@
     "markdown_sha256": "5db4cf7025e66c17d039601818e1775d8d500ee8a65c79bb7a02348929ac6741",
     "review": "Fetched main text read by assistant; embedded images not visually inspected.",
     "redistributed_source_text": false
+  },
+  {
+    "source_id": "H5",
+    "retrieved_date": "2026-12-07",
+    "url": "https://stilbok.reykjavik.is/9e73148d6/p/0494f8-stilbok-reykjavikur",
+    "resolved_url": "https://stilbok.reykjavik.is/9e73148d6/p/0494f8-stilbok-reykjavikur",
+    "status_code": 200,
+    "title": "Stílbók Reykjavíkur",
+    "markdown_sha256": null,
+    "pages_read": [
+      "37a817-rodd-reykjavikurborgar",
+      "63cdd0-hvernig-er-fjalla-um-reykjavik",
+      "5515af-malfar-og-ritun",
+      "83138f-algengar-mal--og-ritvillur",
+      "518d69-orabkur-og-ekkingargrunnar",
+      "73cd79-enska",
+      "872f0a-bref",
+      "777b29-frettatilkynningar-",
+      "2555ae-fundargerir",
+      "6416c0-glrur",
+      "6575ee-prenta-efni",
+      "60e5fc-samfelagsmilar",
+      "4005e5-starfsauglysingar",
+      "67d2b1-umsoknir-og-notendavimot",
+      "45de79-vefsiur",
+      "44b883-oraval-og-inngilding",
+      "02a2ad-yingar",
+      "2651e9-hva-er-stilbok",
+      "06ec4a-heimildir"
+    ],
+    "review": "JavaScript-rendered pages fetched with a rendering scraper and read by assistant; no content fingerprint recorded because the rendered text is not stable between fetches. Embedded images not visually inspected.",
+    "redistributed_source_text": false
   }
 ]

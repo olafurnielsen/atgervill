@@ -79,7 +79,7 @@ ln -s "$PWD/yfirlestur" ~/.claude/skills/yfirlestur
 
 ## Skipulag
 
-- `yfirlestur/`: viðbótin sjálf. [SKILL.md](yfirlestur/SKILL.md), [ritstjórnarreglur](yfirlestur/references/reglur.md), [heimildir](yfirlestur/references/heimildir.md) og [matsaðferð](yfirlestur/references/mat.md).
+- `yfirlestur/`: viðbótin sjálf. [SKILL.md](yfirlestur/SKILL.md), [ritstjórnarreglur](yfirlestur/references/reglur.md), [viðmið um þjónustutexta og hússtíl](yfirlestur/references/textategundir.md), [heimildir](yfirlestur/references/heimildir.md) og [matsaðferð](yfirlestur/references/mat.md).
 - `.claude-plugin/`: lýsing viðbótarinnar og viðbótasafnsins fyrir Claude Code.
 - `profanir/`: 17 tilbúin dæmi, geymd úttök, vélræn varðveislupróf og síðari keyrslur. Sjá [uppruna og notkun](profanir/UPPRUNI-OG-NOTKUN.md).
 
