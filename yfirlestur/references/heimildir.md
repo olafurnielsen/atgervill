@@ -1,6 +1,6 @@
 # Heimildir og notkun þeirra
 
-Kannað 27. október 2026. Hér eru tenglar og stuttar samantektir, ekki afrit heimildatexta. Skil milli málreglna og eigin ritstjórnarvals eru merkt í reglur.md.
+H1–H4 kannaðar 27. október 2026, H5 7. desember 2026. Hér eru tenglar og stuttar samantektir, ekki afrit heimildatexta. Skil milli málreglna og eigin ritstjórnarvals eru merkt í reglur.md.
 
 ## H1 — Ritreglur Íslenskrar málnefndar
 
@@ -33,10 +33,19 @@ Kannað 27. október 2026. Hér eru tenglar og stuttar samantektir, ekki afrit h
 - Notkun: velja viðeigandi hjálpargagn fyrir merkingu, íðorð eða tiltekið málfarsatriði. Þessi yfirlitssíða sannar ekki einstakar orðalagsleiðréttingar.
 - Réttindi: aðeins stutt eigin samantekt og tenglar; enginn heimildatexti í prófunarsafni.
 
+## H5 — Stílbók Reykjavíkur
+
+- https://stilbok.reykjavik.is/9e73148d6/p/0494f8-stilbok-reykjavikur
+- Ábyrgð: Reykjavíkurborg. Vefurinn er birtur í zeroheight og efnið hlaðið með JavaScript; síðurnar náðust með vafraþáttun 7. desember 2026 og textinn var lesinn. Myndir voru ekki sjónrýndar. Vefurinn sagði þá að stílbókin hefði síðast verið uppfærð fyrir tveimur árum.
+- Lesið: rödd borgarinnar, málfar og ritun, algengar mál- og ritvillur, orðabækur og þekkingargrunnar, enska, bréf, fréttatilkynningar, fundargerðir, glærur, prentað efni, samfélagsmiðlar, starfsauglýsingar, umsóknir og notendaviðmót, vefsíður, orðaval og inngilding, þýðingar, um stílbókina og heimildaskrá hennar. Síður um myndaval og mörkun voru ekki lesnar.
+- Notkun: stoð fyrir R13–R18 og gátlistann um algengar villur í reglur.md, og fyrir textategundir.md. Stílbókin vísar sjálf á ritreglur (H1), BÍN (H3), Málfarsbankann og málið.is til uppflettingar og byggir meðal annars á málstefnu borgarinnar og ábendingum Ólafs Oddssonar um gott mál.
+- Afmörkun: hússtíll eins sveitarfélags fyrir þjónustutexta, ekki málstaðall. Ráð um jákvætt orðalag, lengd málsgreina, ávörp, kynhlutlaust mál og orð um hópa fólks eru val útgefanda og gilda hér aðeins innan varðveisluviðmiðanna. Mat stílbókarinnar á „vera að“ með nafnhætti og á „varðandi“ og „gagnvart“ er stílráð. Í texta stílbókarinnar sjálfrar eru ritvillur, svo rithátt einstakra orða þar þarf að sannreyna í H1 eða H3. Reglur hennar um ensku, letur, merki og verklag borgarinnar eru ekki teknar upp.
+- Réttindi: ekkert endurnotkunarleyfi er tilgreint. Aðeins eigin samantekt og tenglar; dæmi stílbókarinnar eru ekki endurbirt og enginn texti hennar er í prófunarsafninu.
+
 ## Heimildaforðinn er ekki prófunarsafnið
 
 Öll fyrir/eftir-dæmi verkefnisins eru nýsamin í þessu verkefni. Engin úrlausn er eignuð Árnastofnun eða Stafrænu Íslandi. Enginn innfluttur texti hefur verið merktur frjáls án staðfests leyfis. Síðar má bæta við rauntextum með skráðu samþykki rétthafa eða viðeigandi leyfi; opin vefsíða ein og sér nægir ekki.
 
 ## Skráning viðbótarsóknar
 
-H2 og H3 voru sóttar og lesnar 27. október 2026. Slóðir, svörun og efnisfingraför eru skráð í `heimildasokn.json` við hlið þessa skjals; afrit síðutextanna fylgja ekki.
+H2 og H3 voru sóttar og lesnar 27. október 2026 og H5 7. desember 2026. Slóðir og svörun eru skráð í `heimildasokn.json` við hlið þessa skjals, ásamt efnisfingraförum fyrir H2 og H3; afrit síðutextanna fylgja ekki.
