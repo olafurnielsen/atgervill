@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/olafurnielsen/atgervill/compare/v0.5.0...v0.6.0) (2026-12-08)
+
+
+### Features
+
+* **yfirlestur:** add service-text guidance and language rules from Stílbók Reykjavíkur ([#6](https://github.com/olafurnielsen/atgervill/issues/6)) ([6828354](https://github.com/olafurnielsen/atgervill/commit/6828354368b15a1083c8774ef1ee62040548517e))
+
 ## [0.5.0](https://github.com/olafurnielsen/atgervill/compare/v0.4.0...v0.5.0) (2026-10-27)
 
 
