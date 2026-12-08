@@ -1,12 +1,12 @@
 {
-  "name": "atgervill",
+  "name": "afgervill",
   "version": "0.5.0",
   "description": "Yfirlestur á íslenskum texta sem gerir hann skýrari og eðlilegri en varðveitir merkingu og rödd höfundar.",
   "author": {
     "name": "Olafur Nielsen"
   },
-  "homepage": "https://github.com/olafurnielsen/atgervill",
-  "repository": "https://github.com/olafurnielsen/atgervill",
+  "homepage": "https://github.com/olafurnielsen/afgervill",
+  "repository": "https://github.com/olafurnielsen/afgervill",
   "license": "MIT",
   "keywords": [
     "íslenska",
@@ -15,6 +15,6 @@
     "copyediting"
   ],
   "skills": [
-    "./yfirlestur"
+    "./afgervill"
   ]
 }

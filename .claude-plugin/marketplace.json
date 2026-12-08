@@ -1,12 +1,12 @@
 {
-  "name": "atgervill",
+  "name": "afgervill",
   "description": "Viðbætur fyrir íslenskan texta",
   "owner": {
     "name": "Olafur Nielsen"
   },
   "plugins": [
     {
-      "name": "atgervill",
+      "name": "afgervill",
       "source": "./",
       "description": "Yfirlestur á íslenskum texta sem gerir hann skýrari og eðlilegri en varðveitir merkingu og rödd höfundar."
     }

@@ -1,6 +1,6 @@
-# Atgervill
+# Afgervill
 
-Atgervill er viðbót sem les yfir íslenskan texta, fyrir Claude Code, Codex, ChatGPT og claude.ai. Hún gerir textann skýrari og eðlilegri án þess að breyta því sem höfundur segir: neitanir, fyrirvarar, skyldur og heimildir, tölur, gerendur og tilvitnanir haldast. Merking og rödd höfundar ganga fyrir stílfegurð.
+Afgervill er viðbót sem les yfir íslenskan texta, fyrir Claude Code, Codex, ChatGPT og claude.ai. Hún gerir textann skýrari og eðlilegri án þess að breyta því sem höfundur segir: neitanir, fyrirvarar, skyldur og heimildir, tölur, gerendur og tilvitnanir haldast. Merking og rödd höfundar ganga fyrir stílfegurð.
 
 Viðbótin metur ekki hvort texti sé vélskrifaður og lofar engu um gervigreindargreina.
 
@@ -13,33 +13,33 @@ Viðbótin metur ekki hvort texti sé vélskrifaður og lofar engu um gervigrein
 Í Claude Code (2.1.275 eða nýrri) dugar ein skipun:
 
 ```
-/plugin install atgervill --marketplace olafurnielsen/atgervill
+/plugin install afgervill --marketplace olafurnielsen/afgervill
 ```
 
-Einnig má biðja Claude um það, til dæmis: „Settu upp viðbótina atgervill úr olafurnielsen/atgervill.“
+Einnig má biðja Claude um það, til dæmis: „Settu upp viðbótina afgervill úr olafurnielsen/afgervill.“
 
 Úr skel:
 
 ```sh
-claude plugin install atgervill --marketplace olafurnielsen/atgervill
+claude plugin install afgervill --marketplace olafurnielsen/afgervill
 ```
 
 Á eldri útgáfum Claude Code þarf tvö skref:
 
 ```sh
-claude plugin marketplace add olafurnielsen/atgervill
-claude plugin install atgervill@atgervill
+claude plugin marketplace add olafurnielsen/afgervill
+claude plugin install afgervill@afgervill
 ```
 
-Viðbótin verður virk í næstu lotu, eða strax eftir `/reload-plugins`. Nýjar útgáfur sækir `claude plugin update atgervill`.
+Viðbótin verður virk í næstu lotu, eða strax eftir `/reload-plugins`. Nýjar útgáfur sækir `claude plugin update afgervill`.
 
 ### Codex
 
 Codex les sama viðbótasafn:
 
 ```sh
-codex plugin marketplace add olafurnielsen/atgervill
-codex plugin add atgervill@atgervill
+codex plugin marketplace add olafurnielsen/afgervill
+codex plugin add afgervill@afgervill
 ```
 
 Nýjar útgáfur sækir `codex plugin marketplace upgrade`. Einnig má biðja Codex að setja viðbótina upp.
@@ -48,16 +48,16 @@ Nýjar útgáfur sækir `codex plugin marketplace upgrade`. Einnig má biðja Co
 
 Í ChatGPT eru viðbætur af þessu tagi í boði á Business-, Enterprise-, Healthcare- og Edu-áskriftum. Tvær leiðir eru færar:
 
-- **Fyrir einn notanda:** sæktu `yfirlestur.zip` af [nýjustu útgáfunni](https://github.com/olafurnielsen/atgervill/releases/latest) og hladdu henni upp undir **Plugins → Skills → Create → Upload from your computer**.
-- **Fyrir vinnusvæði:** stjórnandi flytur inn `https://github.com/olafurnielsen/atgervill` undir **Plugins → Add → Import marketplace** í Admin Console. ChatGPT samstillir viðbótina daglega eftir það.
+- **Fyrir einn notanda:** sæktu `afgervill.zip` af [nýjustu útgáfunni](https://github.com/olafurnielsen/afgervill/releases/latest) og hladdu henni upp undir **Plugins → Skills → Create → Upload from your computer**.
+- **Fyrir vinnusvæði:** stjórnandi flytur inn `https://github.com/olafurnielsen/afgervill` undir **Plugins → Add → Import marketplace** í Admin Console. ChatGPT samstillir viðbótina daglega eftir það.
 
 ### claude.ai og Claude Desktop
 
-Sæktu `yfirlestur.zip` af [nýjustu útgáfunni](https://github.com/olafurnielsen/atgervill/releases/latest) og hladdu henni upp í stillingunum.
+Sæktu `afgervill.zip` af [nýjustu útgáfunni](https://github.com/olafurnielsen/afgervill/releases/latest) og hladdu henni upp í stillingunum.
 
 ## Notkun
 
-Í Claude Code má kalla viðbótina fram með `/atgervill:yfirlestur` og textanum. Alls staðar má einfaldlega biðja um yfirlestur á íslenskum texta. Viðbótin skilar endurskoðuðum texta og stuttum athugasemdum um efnislegan vafa. Fyrir/eftir-samanburð eða breytingalista má biðja um sérstaklega.
+Í Claude Code má kalla viðbótina fram með `/afgervill:afgervill` og textanum. Alls staðar má einfaldlega biðja um yfirlestur á íslenskum texta. Viðbótin skilar endurskoðuðum texta og stuttum athugasemdum um efnislegan vafa. Fyrir/eftir-samanburð eða breytingalista má biðja um sérstaklega.
 
 Þrjár stillingar eru í boði:
 
@@ -69,17 +69,17 @@ Viðbótin krefst hvorki API-lykils, tiltekinnar vefþjónustu né annarra viðb
 
 ## Án viðbótakerfisins
 
-Mappan `yfirlestur/` virkar líka ein og sér. Í Claude Code verður hún að `/yfirlestur` ef hún liggur í `~/.claude/skills/` (öll verkefni) eða `.claude/skills/` (eitt verkefni), til dæmis sem tákntengill úr klóni af hirslunni:
+Mappan `afgervill/` virkar líka ein og sér. Í Claude Code verður hún að `/afgervill` ef hún liggur í `~/.claude/skills/` (öll verkefni) eða `.claude/skills/` (eitt verkefni), til dæmis sem tákntengill úr klóni af hirslunni:
 
 ```sh
-ln -s "$PWD/yfirlestur" ~/.claude/skills/yfirlestur
+ln -s "$PWD/afgervill" ~/.claude/skills/afgervill
 ```
 
-`yfirlestur/agents/openai.yaml` geymir lýsigögn fyrir Codex.
+`afgervill/agents/openai.yaml` geymir lýsigögn fyrir Codex.
 
 ## Skipulag
 
-- `yfirlestur/`: viðbótin sjálf. [SKILL.md](yfirlestur/SKILL.md), [ritstjórnarreglur](yfirlestur/references/reglur.md), [viðmið um þjónustutexta og hússtíl](yfirlestur/references/textategundir.md), [heimildir](yfirlestur/references/heimildir.md) og [matsaðferð](yfirlestur/references/mat.md).
+- `afgervill/`: viðbótin sjálf. [SKILL.md](afgervill/SKILL.md), [ritstjórnarreglur](afgervill/references/reglur.md), [viðmið um þjónustutexta og hússtíl](afgervill/references/textategundir.md), [heimildir](afgervill/references/heimildir.md) og [matsaðferð](afgervill/references/mat.md).
 - `.claude-plugin/`: lýsing viðbótarinnar og viðbótasafnsins fyrir Claude Code.
 - `profanir/`: 17 tilbúin dæmi, geymd úttök, vélræn varðveislupróf og síðari keyrslur. Sjá [uppruna og notkun](profanir/UPPRUNI-OG-NOTKUN.md).
 

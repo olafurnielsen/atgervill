@@ -1,12 +1,12 @@
 ---
-name: yfirlestur
+name: afgervill
 description: >-
   Revise Icelandic prose for natural phrasing, clarity, and the author's voice,
   with medium editorial revision by default. Use for Icelandic copyediting,
   stylistic revision, or requests to make Icelandic text less formulaic or
   AI-like. Does not assess authorship or promise to bypass AI detectors.
 ---
-# Yfirlestur
+# Afgervill
 
 Gerðu íslenskan texta skýrari og eðlilegri án þess að breyta því sem höfundur segir. Markmiðið er læsileiki og trúverðug rödd, ekki að fela uppruna textans. Ekki bæta við tilbúnum mistökum, persónulegum minningum eða heimildum og ekki fullyrða að texti standist gervigreindargreiningu.
 
@@ -36,4 +36,4 @@ Varðveittu slóðir, tilvísanamerki, kóða og merkingarbær sniðmerki. Í Ma
 
 ## Prófun við breytingar á viðbótinni
 
-Notaðu [matsaðferðina](references/mat.md). Prófunargögnin eru í `profanir/` í kóðahirslu verkefnisins, ekki í möppunni `yfirlestur/`: prófunartextar, fyrir/eftir-pör og niðurstöður fyrstu yfirferðar. Þau eru tilbúin þróunardæmi, ekki óháð staðfesting á almennum árangri.
+Notaðu [matsaðferðina](references/mat.md). Prófunargögnin eru í `profanir/` í kóðahirslu verkefnisins, ekki í möppunni `afgervill/`: prófunartextar, fyrir/eftir-pör og niðurstöður fyrstu yfirferðar. Þau eru tilbúin þróunardæmi, ekki óháð staðfesting á almennum árangri.
